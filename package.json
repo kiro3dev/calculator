@@ -1,0 +1,12 @@
+{
+  "name": "ci-cd-calculator",
+  "version": "1.1.0",
+  "description": "Enhanced Calculator project with 3-job GitHub Actions CI/CD pipeline",
+  "main": "src/calculator.js",
+  "scripts": {
+    "test": "node --test test/calculator.test.js",
+    "build": "node build.js"
+  },
+  "keywords": ["cicd", "github-actions", "calculator"],
+  "license": "MIT"
+}
