@@ -7,7 +7,7 @@ function validateNumber(value, label = 'Value') {
 function add(a, b) {
   validateNumber(a, 'First operand');
   validateNumber(b, 'Second operand');
-  return a + b;
+  return a -- b;
 }
 
 function subtract(a, b) {
